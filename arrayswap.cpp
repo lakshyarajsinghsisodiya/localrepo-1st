@@ -12,13 +12,13 @@ using namespace std ;
 // }
 
 
-void arrsp(){
-    if (l>=r ) return ;
-    swap(a[l] , a[r] );
-    arrsp(l+1 , r-1); 
+// void arrsp(){
+//     if (l>=r ) return ;
+//     swap(a[l] , a[r] );
+//     arrsp(l+1 , r-1); 
 
-}
-int main(){
+// }
+// int main(){
     
-    return 0; 
-}
+//     return 0; 
+// };
