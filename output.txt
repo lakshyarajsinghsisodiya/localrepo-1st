@@ -1,0 +1,5 @@
+aryn
+17
+61
+child destructor hu
+parent destructor hu
