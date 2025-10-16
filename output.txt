@@ -1,5 +1,1 @@
-aryn
-17
-61
-child destructor hu
-parent destructor hu
+12345 2345 345 45 5 
