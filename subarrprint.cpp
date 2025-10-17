@@ -9,15 +9,19 @@ int main(){
     int arr[5] = {1,2,3,4,5,};
     
     for(int st=0 ; st<n ; st ++){
-         int sum = 0;
+         int currsum = 0;
         for (int end=st ; end<n  ; end++){
-            cout << sum + arr[end];
+            currsum = currsum+ arr[end];
+            
 
             
     }
-    cout << " ";
-    } cout << endl ;
-    
+    cout << currsum ;
+     cout << " ";
+    }
+   
+ cout << endl ;
+
 
 
 

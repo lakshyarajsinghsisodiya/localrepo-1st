@@ -7,15 +7,16 @@ void swap(int m ,int  n  ){
    int t = m  ; 
     m = n ; 
     n = t ;
-    cout  << "value of a " << a << endl << "vlaue of b " << b ;
+    cout  << "value of a " << m << endl << "vlaue of b " << n ;
 
 }
 int main(){
     int  m , n  ;
 
+
     cin >> m  >>  n ;
 
 
-    swap(  );
+    swap(m,n);
     return 0;  
 }
